@@ -30,7 +30,7 @@
   font-weight: 500;
   color: var(--color-accent);
   letter-spacing: 0.1em;
-  text-transform: uppercase;
+  text-transform: none;
   margin-bottom: var(--space-6);
 }
 
@@ -62,7 +62,7 @@
 
 .team-page__card:hover {
   box-shadow: var(--shadow-lift);
-  transform: translateY(-2px);
+  transform: scale(1.01);
 }
 
 .team-page__card-photo {
@@ -98,7 +98,7 @@
   font-size: var(--text-xs);
   font-weight: 500;
   color: var(--color-accent);
-  text-transform: uppercase;
+  text-transform: none;
   letter-spacing: 0.08em;
   line-height: 1.4;
   margin-bottom: var(--space-3);
