@@ -18,20 +18,22 @@ body {
   font-weight: 400;
   color: var(--color-text);
   background-color: var(--color-bg);
-  line-height: 1.6;
+  line-height: 1.47;
+  letter-spacing: -0.022em;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-display);
-  font-weight: 500;
-  line-height: 1.2;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
   color: var(--color-text);
 }
 
 p {
-  line-height: 1.7;
+  line-height: 1.47;
 }
 
 a {
@@ -63,7 +65,7 @@ input, textarea, select {
 
 /* offset fixed navbar height so page content isn't hidden beneath it */
 main {
-  padding-top: 72px;
+  padding-top: 48px;
 }
 
 .wrapper {

@@ -1,35 +1,38 @@
 .service-card {
-  display: block;
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
-  padding: var(--space-6);
-  text-decoration: none;
-  transition: box-shadow var(--transition-base), transform var(--transition-base), border-color var(--transition-base);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 280px;
+  background: #ffffff;
+  border-radius: var(--radius-lg);
+  padding: var(--space-8);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
 }
 
 .service-card:hover {
+  transform: scale(1.02);
   box-shadow: var(--shadow-lift);
-  transform: translateY(-2px);
-  border-color: var(--color-border-strong);
 }
 
 .service-card__title {
-  font-family: var(--font-display);
-  font-size: var(--text-xl);
-  font-weight: 500;
+  font-size: var(--text-2xl);
+  font-weight: 600;
+  letter-spacing: -0.03em;
   color: var(--color-text);
   margin-bottom: var(--space-3);
-  line-height: 1.25;
+  line-height: 1.12;
 }
 
 .service-card__description {
-  font-family: var(--font-body);
-  font-size: var(--text-sm);
+  font-size: var(--text-base);
   color: var(--color-text-muted);
-  line-height: 1.65;
+  line-height: 1.4;
+  flex: 1;
 }
 
-.service-card:hover .service-card__title {
-  color: var(--color-primary);
+.service-card::after {
+  content: "Learn more \203A";
+  margin-top: var(--space-6);
+  font-size: var(--text-base);
+  color: var(--color-link);
 }
